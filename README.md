@@ -1,26 +1,49 @@
-# Word Count Guides and Writing Resources
+# JavaScript Word and Character Counter
 
-Welcome to Word Count Guides, a collection of practical resources to help students, bloggers, writers, and professionals improve their writing.
+A JavaScript-based text analysis utility for counting words, characters, sentences, paragraphs, and other useful text statistics.
 
-## Explore Our Guides
+This project is designed to help developers understand basic text analysis and implement useful counting features in web applications.
 
-- Word count requirements for academic assignments
-- How to calculate essay word counts
-- Average words per paragraph
-- How many sentences are in 100 words?
-- Word count tips for ESL students
-- Word count vs. character count
-- How to estimate reading time
-- Tips for writing within word limits
+## Features
 
-## Free Online Writing Tool
+- **Word Counter:** Count the total number of words in a text.
+- **Character Counter:** Calculate the total number of characters.
+- **Sentence Counter:** Count sentences in written content.
+- **Paragraph Counter:** Identify and count paragraphs.
+- **Reading Time:** Estimate how long it takes to read a piece of text.
+- **Text Analysis:** Get useful statistics to better understand written content.
 
-Use [Words Counter Tool](https://wordscountertool.com/) to count words, characters, sentences, paragraphs, reading time, and word density instantly.
+## Live Online Tool
 
-## Who Can Benefit?
+Try the free online text analysis tool:
 
-Students, teachers, bloggers, content writers, freelancers, and anyone who works with text.
+https://wordscountertool.com/
 
-## Purpose
+Words Counter Tool helps students, bloggers, writers, freelancers, and professionals analyze their text quickly.
 
-This repository provides educational information and practical writing resources to make writing and editing easier.
+## Use Cases
+
+- Checking essay and assignment word counts.
+- Measuring character limits for online content.
+- Analyzing blog posts and articles.
+- Checking paragraph structure.
+- Estimating reading time.
+- Reviewing written content before publishing.
+
+## Technologies
+
+- JavaScript
+- HTML
+- CSS
+
+## About
+
+This repository is related to text counting and text analysis functionality.
+
+For a free online experience, visit:
+
+**[Words Counter Tool](https://wordscountertool.com/)**
+
+## License
+
+Check the repository's existing license file for usage and distribution terms.
